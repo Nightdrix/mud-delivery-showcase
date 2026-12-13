@@ -6,7 +6,7 @@
 
 You deliver cargo and help through forest, meadow and mud, where there are hardly any roads. You choose your vehicle, your route and your gear. The winch is the very last resort.
 
-**Status:** build 43 (December 13, 2026). The game is playable. Every playtest round produces a new list of improvements; the points from build 43 are being worked on now.
+**Status:** build 43 (December 13, 2026). This is a hobby project of mine, and it is still very early gameplay. The game is playable, but a lot is still rough or missing. Every playtest round produces a new list of improvements; the points from build 43 are being worked on now.
 
 ---
 
@@ -55,7 +55,7 @@ Every vehicle has its own drivetrain: clutch, gearbox, transfer case, diff locks
 
 ## How it's made
 
-This is a hobby project. The game is built by a team of AI agents ([Claude Code](https://claude.com/claude-code)), each with its own specialty:
+The game is built by a team of AI agents ([Claude Code](https://claude.com/claude-code)), each with its own specialty:
 - driving physics and mud;
 - levels;
 - light and sky;
