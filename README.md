@@ -1,76 +1,69 @@
 # Mud Delivery
 
-*Een offroad-rijspel over modder, lieren en zware wagens, gemaakt in Unity 6.*
-*An offroad driving game about mud, winches and heavy vehicles, built in Unity 6. The project is in Dutch; an English summary is at the bottom.*
+*An offroad driving game about mud, winches and heavy vehicles, built in Unity 6.*
 
-![Oude klinkers tussen natte wei en modderbak op het Testterrein](beelden/weide-en-klinkers.jpg)
+![Old cobblestones between a wet meadow and a mud pit on the test grounds](beelden/weide-en-klinkers.jpg)
 
-Je brengt vracht en hulp door bos, wei en modder. Wegen zijn er nauwelijks. Je kiest je wagen, je route en je uitrusting. De lier is het allerlaatste redmiddel.
+You deliver cargo and help through forest, meadow and mud, where there are hardly any roads. You choose your vehicle, your route and your gear. The winch is the very last resort.
 
-**Stand:** build 43 (13 december 2026). Het spel is speelbaar. Na elke speelronde komt er een nieuwe lijst met verbeterpunten; nu wordt aan de punten van build 43 gewerkt.
-
----
-
-## Wat er nu in zit
-
-### Modder die meegeeft
-- De grond vervormt onder de banden: zode, zand, klei, grind, kinderkopjes en asfalt reageren elk anders.
-- Sporen blijven liggen, lopen vol water en worden dieper als je blijft spinnen.
-- Gras kan stukgereden worden: eerst drassig, dan modder.
-- Waden door water, met ontluchters, een boeggolf en motoren die kunnen verzuipen.
-
-### Acht wagens, elk met een eigen rol
-- Jeep (kort en lang), pick-up en servicewagen: verkennen en redden.
-- Een lichte DAF-vrachtwagen (4x4), ook in een lange uitvoering: het werkpaard.
-- Een 6x6-bergingstruck voor het zware werk en hoog water.
-- Een trekker, en een aanhanger.
-
-Elke wagen heeft een eigen aandrijflijn: koppeling, versnellingsbak, verdeelbak, sperren en banden per as. Je kunt hem ook slopen: een bak die verspant, een motor die oververhit raakt, een koprol met schade.
-
-![Een jeep op een zijhelling van 36 graden, met de hellingmeter rechtsboven](beelden/jeep-op-zijhelling.jpg)
-
-### Lieren en slepen
-- Een liertrommel met lagen, warmte en een accu, en een kabel die kan breken.
-- Bomen kunnen dienen als lieranker. Ze kunnen ook knakken als je te hard trekt.
-- Je kunt een andere wagen als anker gebruiken of slepen.
-
-### Een wereld om in te rijden
-- Een **Testterrein** met secties voor elke grondsoort.
-- **Bosparcours**, **Bergpad** en **Rivierdal**, een dal van 512 m met wegen en bruggen.
-- **De Veluwe**: een gegenereerd land van 2 bij 2 km, met heide, stuifzand, beekjes, dorpjes en omgewaaide bomen.
-- Dag en nacht, regen, mist, zonnestralen en koplampen.
-- Wind, vogels, regen op het dak en een gesynthetiseerd dieselgeluid per motor.
-
-### Spelen
-- Opdrachten in een open wereld: vracht rijden en gestrande wagens bergen.
-- Je verdient euro's en koopt onderdelen: banden, lift, bumpers, beschermplaten, een dakrek en een hellingmeter.
-- Garage en werkplaats om te repareren.
-- Cockpitstand met een bestuurder die echt aan de knoppen zit.
-- Samen spelen op LAN.
-- Mods voor wagens, grond en objecten.
-- Nederlands en Engels.
-
-![De winkel en het dashboard van de jeep](beelden/winkel-en-dashboard.jpg)
+**Status:** build 43 (December 13, 2026). The game is playable. Every playtest round produces a new list of improvements; the points from build 43 are being worked on now.
 
 ---
 
-## Hoe het gemaakt wordt
+## What's in it now
 
-Dit is een hobbyproject. Het spel wordt gebouwd met een team van AI-agents ([Claude Code](https://claude.com/claude-code)), elk met een eigen vak:
-- rijfysica en modder;
+### Mud that gives way
+- The ground deforms under the tyres. Turf, sand, clay, gravel, cobblestones and asphalt each behave differently.
+- Ruts stay behind, fill up with water and get deeper if you keep spinning.
+- Grass can be driven to ruin: first soggy, then mud.
+- Wading through water, with breathers, a bow wave and engines that can drown.
+
+### Eight vehicles, each with its own role
+- **Jeep** (short and long wheelbase), pickup and service truck: scouting and rescue.
+- **Light DAF truck** (4x4), also in a long version: the workhorse.
+- **6x6 recovery truck:** heavy work and high water.
+- **Tractor**, plus a trailer.
+
+Every vehicle has its own drivetrain: clutch, gearbox, transfer case, diff locks and tyres per axle. You can also wreck it: a gearbox that winds up, an engine that overheats, a rollover that leaves damage.
+
+![A jeep on a 36-degree side slope, with the inclinometer at the top right](beelden/jeep-op-zijhelling.jpg)
+
+### Winching and towing
+- A winch drum with cable layers, heat and a battery, and a cable that can snap.
+- Trees work as winch anchors, but they can snap if you pull too hard.
+- Another vehicle can serve as an anchor, or you can tow it.
+
+### A world to drive in
+- **Test grounds**, with a section for every ground type.
+- **Forest course**, **Mountain track** and **River valley**: a 512 m valley with roads and bridges.
+- **The Veluwe**: a generated 2 × 2 km Dutch landscape with heath, drift sand, streams, villages and wind-thrown trees.
+- Day and night, rain, fog, sun rays and headlights.
+- Sound: wind, birds, rain on the roof, and a diesel sound synthesized for each engine.
+
+### Playing
+- Jobs in an open world: hauling cargo and recovering stranded vehicles.
+- You earn euros and buy parts: tyres, lift kits, bumpers, skid plates, a roof rack and an inclinometer.
+- A garage and workshop for repairs.
+- Cockpit view, with a driver who actually reaches for the controls.
+- LAN co-op.
+- Mods for vehicles, ground types and objects.
+- Dutch and English.
+
+![The shop and the jeep's dashboard](beelden/winkel-en-dashboard.jpg)
+
+---
+
+## How it's made
+
+This is a hobby project. The game is built by a team of AI agents ([Claude Code](https://claude.com/claude-code)), each with its own specialty:
+- driving physics and mud;
 - levels;
-- licht en lucht;
-- 3D-modellen;
-- winkel;
-- menu;
-- motorgeluid.
+- light and sky;
+- 3D models;
+- the shop;
+- menus;
+- engine sound.
 
-Een manager-agent verdeelt het werk en controleert elke wijziging voordat die in het spel komt. Dat gebeurt met vaste proeven: met een functie uit moet alles bit voor bit gelijk blijven aan wat er al was. Nieuwe dingen komen eerst alleen op het Testterrein.
+A manager agent hands out the work and checks every change before it goes into the game. Fixed tests are part of that check: with a feature switched off, everything must stay bit-for-bit identical to what was there before. New things first appear only on the test grounds.
 
-De code zelf is niet openbaar. Deze pagina laat zien hoe het ervoor staat.
-
----
-
-## English summary
-
-**Mud Delivery** is a hobby offroad driving game in Unity 6. Ground deforms under the tyres, and every soil type behaves differently. It has eight vehicles with a full drivetrain that can be damaged, a winch with drum layers and cable breaks, and levels up to a generated 2 × 2 km Dutch heathland. Current state: build 43 (December 2026), playable, improved after every playtest round. It is built by a team of AI agents (Claude Code), coordinated by a manager agent. The source code is private; this page shows the progress.
+The source code is private. This page shows how the game is coming along.
