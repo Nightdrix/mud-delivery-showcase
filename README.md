@@ -37,7 +37,17 @@ You deliver cargo and help through forest, meadow and mud, where there are hardl
 - In sand, grip only comes when the wheels slip a little. Too much throttle and you dig in; easing off gets you out.
 - Mud is wetter after rain, and carrying cargo changes everything: ratchet straps, payload, springs that sag.
 
+![The jeep stuck deep in a mud pit, low from the front, with its reflection in the water](beelden/jeep-vast-in-modder.jpg)
+
 ![The jeep in tall grass next to the road, with ruts behind it](beelden/jeep-in-hoog-gras.jpg)
+
+### Suspension you can see working
+- The axles articulate over rocks and bumps, the springs compress, and on crossed bumps a wheel lifts clear off the ground.
+- Every wheel carries its own load, so where the weight goes decides which wheel still has grip.
+
+![Crossed bumps: the front wheel hangs in the air while the other one is pushed up](beelden/vering-kruisbulten.jpg)
+
+![Crawling over the rocks, the front suspension fully compressed](beelden/vering-keien.jpg)
 
 ---
 
@@ -51,6 +61,8 @@ You deliver cargo and help through forest, meadow and mud, where there are hardl
 - Wading through water, with breathers, a bow wave and engines that can drown.
 
 ![Seen from above: the jeep in dark mud, throwing clods, with deep ruts behind it](beelden/sporen-van-boven.jpg)
+
+![From behind: the jeep in the mud pit, with clods and ruts in front of the camera](beelden/modder-sporen-achter.jpg)
 
 ![Old cobblestones between a wet meadow and a mud pit on the test grounds](beelden/weide-en-klinkers.jpg)
 
