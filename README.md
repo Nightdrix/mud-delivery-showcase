@@ -8,15 +8,49 @@ You deliver cargo and help through forest, meadow and mud, where there are hardl
 
 **Status:** build 43 (December 13, 2026). This is a hobby project of mine, and it is still very early gameplay. The game is playable, but a lot is still rough or missing. Every playtest round produces a new list of improvements; the points from build 43 are being worked on now.
 
+**Be warned: right now it is fairly hardcore.** This is not an arcade game. You have to think like a real offroad driver: when to engage 4x4, when to drop into low range, when to lock the diffs, how much weight you put on your tyres and how much throttle the ground can take. Get it wrong and you dig yourself in, or you break something.
+
+---
+
+## Driving takes thought
+
+### You run the drivetrain yourself
+- **Clutch on the mouse.** Hold the button to push the pedal in, move the mouse to let it come up. Let it bite slowly and the jeep creeps; dump it in second against the brake and the diesel stalls.
+- **Gearbox, transfer case and locks.** A manual or automatic gearbox, high and low range, 4x4 on or off, and diff locks per axle.
+- **The engine has a real torque curve** and a turbo that needs time to spool. Floor it without boost and you get black smoke, not power.
+
+### Use it wrong and it breaks
+- Forcing the transfer case into low while it is not ready makes it grind, and it wears for as long as you hold it.
+- Engaging 4x4 while the wheels turn at different speeds gives a bang through the driveline.
+- Driving around on hard ground with 4x4 or the diff locks engaged winds the driveline up: axles and tyres wear.
+- Diff locks only go in below 8 km/h with the wheels turning together. Full throttle with the locks in, against a log, and a driveshaft snaps.
+- Shifting down too early on a descent over-revs the engine and makes the tyres slide.
+- Slip the clutch for half a minute and it fades; keep going and it burns.
+- A worn transfer case can jump out of low range or 4x4 by itself.
+- Water above the air intake drowns the engine. A tree at 30 km/h pushes the radiator into it; a hard hit bends the chassis, and the car pulls to one side.
+
+![A jeep sinking into soft sand, with the ground piling up around the wheels](beelden/jeep-zakt-in-zand.jpg)
+
+### Weight, tyres and ground
+- The ground uses real soil-mechanics values (sand, clay, turf, gravel). How deep a tyre sinks depends on how much weight it carries and how wide it is: a loaded 6x6 sinks deeper than an empty jeep.
+- Tyre pressure matters. Aired-down tyres spread the weight and float on sand; hard tyres roll easier on the road.
+- In sand, grip only comes when the wheels slip a little. Too much throttle and you dig in; easing off gets you out.
+- Mud is wetter after rain, and carrying cargo changes everything: ratchet straps, payload, springs that sag.
+
+![The jeep in tall grass next to the road, with ruts behind it](beelden/jeep-in-hoog-gras.jpg)
+
 ---
 
 ## What's in it now
 
 ### Mud that gives way
-- The ground deforms under the tyres. Turf, sand, clay, gravel, cobblestones and asphalt each behave differently.
+- The ground deforms under every tyre and stays deformed. It is pushed aside into walls, thrown back behind a spinning wheel, and the deepest mud slowly creeps back.
+- Turf, sand, clay, gravel, cobblestones and asphalt each behave differently.
 - Ruts stay behind, fill up with water and get deeper if you keep spinning.
 - Grass can be driven to ruin: first soggy, then mud.
 - Wading through water, with breathers, a bow wave and engines that can drown.
+
+![Seen from above: the jeep in dark mud, throwing clods, with deep ruts behind it](beelden/sporen-van-boven.jpg)
 
 ![Old cobblestones between a wet meadow and a mud pit on the test grounds](beelden/weide-en-klinkers.jpg)
 
@@ -26,7 +60,7 @@ You deliver cargo and help through forest, meadow and mud, where there are hardl
 - **6x6 recovery truck:** heavy work and high water.
 - **Tractor**, plus a trailer.
 
-Every vehicle has its own drivetrain: clutch, gearbox, transfer case, diff locks and tyres per axle. You can also wreck it: a gearbox that winds up, an engine that overheats, a rollover that leaves damage.
+Every vehicle has its own drivetrain, weight and tyres per axle, so each one has to be driven differently.
 
 ![A jeep on a 36-degree side slope, with the inclinometer at the top right](beelden/jeep-op-zijhelling.jpg)
 
