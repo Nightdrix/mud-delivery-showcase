@@ -78,13 +78,22 @@ Every vehicle has its own drivetrain, weight and tyres per axle, so each one has
 
 ![The soggy bank of a spring on the Veluwe, seen from the cab](beelden/veluwe-bron.jpg)
 
+### Native mod support
+Modding is built into the game itself, not bolted on afterwards. You don't need Unity:
+- **Drop a folder in `Mods`** next to the game. Each mod is a `mod.json` plus plain JSON files.
+- **Add or change vehicles:** start from an existing one with `basedOn` and only change what you want, such as engine, gearbox, axles, tyres, winch, brakes, steering, weight and garage bay. A modded vehicle shows up in the garage like any other.
+- **Add your own 3D models** as `.glb` files (from Blender or any other 3D tool). The game reads the parts by name: wheels, lights, winch, guards.
+- **Also moddable:** ground types, objects in the world, trailers, shop parts and engine sounds.
+- **Friendly JSON:** comments allowed, words instead of numbers for choices, and error messages with the line number and a suggestion. Every load writes a report.
+- **Mods on or off** from the main menu.
+- **In LAN co-op,** the host's mods are sent to the other players automatically (data only).
+
 ### Playing
 - Jobs in an open world: hauling cargo and recovering stranded vehicles.
 - You earn euros and buy parts: tyres, lift kits, bumpers, skid plates, a roof rack and an inclinometer.
 - A garage and workshop for repairs.
 - Cockpit view, with a driver who actually reaches for the controls.
 - LAN co-op.
-- Mods for vehicles, ground types and objects.
 - Dutch and English.
 
 ![The shop and the jeep's dashboard](beelden/winkel-en-dashboard.jpg)
