@@ -2,7 +2,7 @@
 
 *An offroad driving game about mud, winches and heavy vehicles, built in Unity 6.*
 
-![Old cobblestones between a wet meadow and a mud pit on the test grounds](beelden/weide-en-klinkers.jpg)
+![Driving the jeep down an old forest path on the Veluwe, towards a spring](beelden/veluwe-bospad.jpg)
 
 You deliver cargo and help through forest, meadow and mud, where there are hardly any roads. You choose your vehicle, your route and your gear. The winch is the very last resort.
 
@@ -17,6 +17,8 @@ You deliver cargo and help through forest, meadow and mud, where there are hardl
 - Ruts stay behind, fill up with water and get deeper if you keep spinning.
 - Grass can be driven to ruin: first soggy, then mud.
 - Wading through water, with breathers, a bow wave and engines that can drown.
+
+![Old cobblestones between a wet meadow and a mud pit on the test grounds](beelden/weide-en-klinkers.jpg)
 
 ### Eight vehicles, each with its own role
 - **Jeep** (short and long wheelbase), pickup and service truck: scouting and rescue.
@@ -39,6 +41,8 @@ Every vehicle has its own drivetrain: clutch, gearbox, transfer case, diff locks
 - **The Veluwe**: a generated 2 × 2 km Dutch landscape with heath, drift sand, streams, villages and wind-thrown trees.
 - Day and night, rain, fog, sun rays and headlights.
 - Sound: wind, birds, rain on the roof, and a diesel sound synthesized for each engine.
+
+![The soggy bank of a spring on the Veluwe, seen from the cab](beelden/veluwe-bron.jpg)
 
 ### Playing
 - Jobs in an open world: hauling cargo and recovering stranded vehicles.
