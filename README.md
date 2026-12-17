@@ -6,7 +6,7 @@
 
 You deliver cargo and help through forest, meadow and mud, where there are hardly any roads. You choose your vehicle, your route and your gear. The winch is the very last resort.
 
-**Status:** build 43 (December 13, 2026). This is a hobby project of mine, and it is still very early gameplay. The game is playable, but a lot is still rough or missing. Every playtest round produces a new list of improvements; the points from build 43 are being worked on now.
+**Status:** December 17, 2026 (latest playtest build: 52). This is a hobby project of mine, and it is still very early gameplay. The game is playable, but a lot is still rough or missing. Every playtest round produces a new list of improvements, and those are being worked through one by one.
 
 **Be warned: right now it is fairly hardcore.** This is not an arcade game. You have to think like a real offroad driver: when to engage 4x4, when to drop into low range, when to lock the diffs, how much weight you put on your tyres and how much throttle the ground can take. Get it wrong and you dig yourself in, or you break something.
 
@@ -37,9 +37,9 @@ You deliver cargo and help through forest, meadow and mud, where there are hardl
 - In sand, grip only comes when the wheels slip a little. Too much throttle and you dig in; easing off gets you out.
 - Mud is wetter after rain, and carrying cargo changes everything: ratchet straps, payload, springs that sag.
 
-![The jeep stuck deep in a mud pit, low from the front, with its reflection in the water](beelden/jeep-vast-in-modder.jpg)
+![The jeep stuck deep in a mud pit, leaning to one side, with its reflection in the water](beelden/jeep-vast-in-modder.jpg)
 
-![The jeep in tall grass next to the road, with ruts behind it](beelden/jeep-in-hoog-gras.jpg)
+![The jeep in tall, wet grass on the test grounds](beelden/jeep-in-hoog-gras.jpg)
 
 ### Suspension you can see working
 - The axles articulate over rocks and bumps, the springs compress, and on crossed bumps a wheel lifts clear off the ground.
@@ -47,7 +47,21 @@ You deliver cargo and help through forest, meadow and mud, where there are hardl
 
 ![Crossed bumps: the front wheel hangs in the air while the other one is pushed up](beelden/vering-kruisbulten.jpg)
 
-![Crawling over the rocks, the front suspension fully compressed](beelden/vering-keien.jpg)
+![Crawling over the rocks, one front wheel pushed high up](beelden/vering-keien.jpg)
+
+### From the driver's seat
+- **A working dashboard.** Speedometer and rev counter, gauges for fuel, engine temperature, battery voltage, tyre pressure and clutch temperature, warning lights, and switches with clear icons for 4x4, low range, the diff locks, the sway bar and the winch.
+- **Use the controls in the cab.** Hold Ctrl and click a switch, the gear lever, the handbrake or the roof lamp. The driver reaches for it too.
+- **Made to look used:** grained plastic, a leather steering wheel with brushed spokes. The long jeep and the pickup share the same cab.
+- **At night** the dials glow, and a dome light (on the test grounds for now) lights up the cab.
+
+![The jeep's dashboard from the driver's seat: leather steering wheel, speedometer, rev counter and gauges](beelden/cabine-dashboard.jpg)
+
+![From the passenger seat: the driver, the switch panels with their icons, and the gear and transfer levers](beelden/cabine-bijrijder.jpg)
+
+![At night the dials glow behind the steering wheel](beelden/cabine-nacht-meters.jpg)
+
+![The jeep at night with the dome light on](beelden/cabine-binnenlampje.jpg)
 
 ---
 
@@ -64,7 +78,7 @@ You deliver cargo and help through forest, meadow and mud, where there are hardl
 
 ![From behind: the jeep in the mud pit, with clods and ruts in front of the camera](beelden/modder-sporen-achter.jpg)
 
-![Old cobblestones between a wet meadow and a mud pit on the test grounds](beelden/weide-en-klinkers.jpg)
+![The jeep on an old cobblestone path between wet meadows on the test grounds](beelden/weide-en-klinkers.jpg)
 
 ### Eight vehicles, each with its own role
 - **Jeep** (short and long wheelbase), pickup and service truck: scouting and rescue.
